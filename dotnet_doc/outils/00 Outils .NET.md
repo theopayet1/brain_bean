@@ -27,6 +27,7 @@ maj: 2026-09-30
 | **`dotnet ef`** | Les migrations de base de données | [[02 Migrations et dotnet ef]] |
 | **`dotnet user-secrets`** | Ranger les secrets de dev hors du repo | [[02 Garder les secrets hors du repo]] |
 | **Docker Desktop** | Faire tourner la base et l'API en conteneurs | [[01 Docker Compose — base de données et API]] |
+| **Fichier `.http`** | Lancer des requêtes HTTP depuis l'IDE, versionnées avec le code | [[02 Tester l'API avec un fichier http]] |
 
 > [!todo] À compléter
 > - [ ] Une note sur les commandes `dotnet` de base

@@ -55,6 +55,7 @@ maj: 2026-09-30
 | Note | Contenu |
 |---|---|
 | [[01 Docker Compose — base de données et API]] | La base seule, puis la base et l'API ensemble, avec le `.env` |
+| [[02 Mailpit — tester les emails en local]] | Un faux serveur mail pour le dev, et l'envoi avec MailKit |
 
 ---
 

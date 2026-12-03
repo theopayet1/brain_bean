@@ -11,7 +11,7 @@ aliases:
   - CSharp — API tierces
   - Intégrer une API externe
 cree: 2026-09-30
-maj: 2026-09-30
+maj: 2026-10-26
 ---
 
 # API tierces
@@ -95,3 +95,4 @@ flowchart TD
 - [[csharp]] — accueil du vault
 - [[04 Tâches de fond (BackgroundService)]] — la boucle de synchronisation
 - [[03 Synchroniser des données externes (upsert)]] — copier sans doublon
+- [[01 Cache et résilience]] — retry, circuit breaker, cache, dernière valeur connue

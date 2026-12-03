@@ -9,7 +9,7 @@ tags:
 aliases:
   - CSharp — tests
 cree: 2026-09-30
-maj: 2026-09-30
+maj: 2026-10-26
 ---
 
 # Tests .NET
@@ -61,6 +61,8 @@ dotnet test
 | Note | Contenu |
 |---|---|
 | [[01 Tester sans dépendances externes]] | Remplacer la base, une API tierce, l'heure et le temps qui passe |
+| [[02 Tests d'intégration et couverture]] | Lancer l'API en mémoire, mesurer la couverture, tester en CI |
+| [[03 Gherkin avec Reqnroll]] | Écrire des scénarios lisibles et les relier à du C# |
 
 ---
 

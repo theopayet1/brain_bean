@@ -9,7 +9,7 @@ tags:
 aliases:
   - Entity Framework Core
 cree: 2026-09-30
-maj: 2026-09-30
+maj: 2026-10-26
 ---
 
 # EF Core
@@ -44,6 +44,8 @@ maj: 2026-09-30
 | [[01 Configurer les entités (IEntityTypeConfiguration)]] | Une classe de config par entité, snake_case, filtre global |
 | [[02 Migrations et dotnet ef]] | Créer et appliquer une migration, et les erreurs fréquentes |
 | [[03 Synchroniser des données externes (upsert)]] | Importer les données d'un autre système sans doublon |
+| [[04 Concevoir le modèle de données]] | Relations, normalisation, index, justifier ses choix |
+| [[05 Multi-tenant — filtre global et intercepteur]] | Filtre global rangé à part + intercepteur d'écriture |
 
 ---
 

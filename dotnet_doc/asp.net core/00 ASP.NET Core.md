@@ -8,7 +8,7 @@ tags:
 aliases:
   - CSharp — ASP.NET Core
 cree: 2026-09-30
-maj: 2026-09-30
+maj: 2026-10-26
 ---
 
 # ASP.NET Core
@@ -63,6 +63,13 @@ flowchart TD
 | [[02 Garder les secrets hors du repo]] | Où ranger une clé ou un token pour qu'il ne parte jamais sur git |
 | [[03 launchSettings et profils de lancement]] | Le fichier qui choisit l'environnement quand on lance depuis l'IDE |
 | [[04 Tâches de fond (BackgroundService)]] | Lancer un traitement toutes les N secondes |
+| [[05 Concevoir des endpoints REST]] | Verbes, codes HTTP, ProblemDetails, versioning |
+| [[06 Authentification et autorisation]] | Annuaire (LDAP), JWT, refresh token, rôles, moindre privilège |
+| [[07 Documenter l'API (OpenAPI)]] | Commentaires `///`, exemples, contrat partagé |
+| [[08 Écrire un middleware]] | Le pipeline HTTP et un middleware maison |
+| [[09 Autorisation et isolation des données (IDOR)]] | `[Authorize]` ne dit pas à qui appartient la donnée |
+| [[10 Lien d'accès par email (jeton à durée limitée)]] | Donner accès à une donnée sans compte |
+| [[11 Pièges ASP.NET Core et EF Core]] | Erreurs rencontrées et corrections |
 
 ---
 
