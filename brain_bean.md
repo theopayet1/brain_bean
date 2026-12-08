@@ -27,7 +27,17 @@ genere: true
 | docsbox | [[docsbox/lien utile\|lien utile]] | 7 |
 | dotnet_doc | [[dotnet_doc/csharp\|csharp]] | 53 |
 | guide | [[guide/01-demarrer\|01-demarrer]] | 5 |
-| skill-doc | — | 3 |
+| skill-doc | [[skill-doc/skill-doc\|skill-doc]] | 4 |
+
+---
+
+## 📄 README des repos
+
+- [[claude-skilljar/README|claude-skilljar]]
+- [[doc_C-plus/README|doc_C-plus]]
+- [[doc_C-plus/_projet-exemple/bookshelf/README|doc_C-plus/_projet-exemple/bookshelf]]
+- [[doc_kotlin/README|doc_kotlin]]
+- [[dotnet_doc/README|dotnet_doc]] — Vault Obsidian de ma doc C# / .NET : construire une API web propre, de l'architecture jusqu'au lancement dans Docker, avec EF Core, les t…
 
 ---
 
@@ -41,6 +51,7 @@ genere: true
 - [[sujets/sujet-ui|ui]] — 24 notes, doc_C-plus, doc_kotlin
 - [[sujets/sujet-base-de-donnees|base-de-donnees]] — 16 notes, doc_C-plus, dotnet_doc
 - [[sujets/sujet-tests|tests]] — 15 notes, doc_C-plus, dotnet_doc
+- [[sujets/sujet-ia|ia]] — 8 notes, claude-skilljar, skill-doc
 - [[sujets/sujet-compilation|compilation]] — 6 notes, doc_C-plus, doc_kotlin
 - [[sujets/sujet-evaluation|evaluation]] — 5 notes, doc_kotlin, dotnet_doc
 - [[sujets/sujet-qualite|qualite]] — 4 notes, doc_kotlin, dotnet_doc
@@ -53,7 +64,6 @@ genere: true
 - [[sujets/sujet-auth|auth]] — 10 notes, dotnet_doc
 - [[sujets/sujet-api-tierce|api-tierce]] — 9 notes, dotnet_doc
 - [[sujets/sujet-memoire|memoire]] — 8 notes, doc_C-plus
-- [[sujets/sujet-ia|ia]] — 7 notes, claude-skilljar
 - [[sujets/sujet-permissions|permissions]] — 7 notes, doc_kotlin
 - [[sujets/sujet-configuration|configuration]] — 5 notes, dotnet_doc
 - [[sujets/sujet-supervision|supervision]] — 5 notes, dotnet_doc

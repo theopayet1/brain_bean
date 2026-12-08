@@ -10,7 +10,7 @@ genere: true
 # 🧠 Sujet — ia
 
 > [!abstract] En une phrase
-> Toutes les notes taguées `#sujet/ia` : **7 notes** dans **1 vault** (claude-skilljar).
+> Toutes les notes taguées `#sujet/ia` : **8 notes** dans **2 vaults** (claude-skilljar, skill-doc).
 
 > [!warning] Note générée
 > Écrite par la synchro (`.github/scripts/build_hubs.py`) : toute modification à la main sera écrasée. Pour changer son contenu, change les tags `sujet/` des notes dans leur vault d'origine.
@@ -26,6 +26,12 @@ genere: true
 - [[claude-skilljar/01 desktop/cowork/02 Cowork — subagents|02 Cowork — subagents]] — Pour un gros travail, l'assistant le découpe entre plusieurs workers en parallèle, puis te rend un seul livrable.
 - [[claude-skilljar/02 recherche/00 Chercher de l'info|00 Chercher de l'info]] — Le plus utile à retenir : quel outil choisir selon ta question.
 - [[claude-skilljar/claude-skilljar|claude-skilljar]] — Mes notes du cours [Claude 101](https://academy.claude.com/fr/courses/claude-101) : les façons de travailler avec l'assistant (Chat, Cowo…
+
+---
+
+## 📁 skill-doc
+
+- [[skill-doc/skill-doc|skill-doc]] — Un skill est un mode d'emploi d'une doc écrit pour une IA : il lui dit quelles notes lire et comment s'en servir.
 
 ---
 
