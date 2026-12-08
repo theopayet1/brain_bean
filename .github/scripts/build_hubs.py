@@ -162,10 +162,20 @@ def build_map(notes, hubs):
         "| Dossier | Sommaire | Notes |",
         "|---|---|---|",
     ]
+    tocs = set()
     for vault in sorted(vaults):
         toc = table_of_contents(vaults[vault])
+        if toc:
+            tocs.add(toc["rel"])
         cell = wiki(toc).replace("|", "\\|") if toc else "—"  # a bare | would split the table cell
         lines.append(f"| {vault} | {cell} | {len(vaults[vault])} |")
+    # READMEs are GitHub landing pages, rarely linked from inside a vault: list them so none floats alone.
+    readmes = [n for n in notes if n["vault"] and n["title"] == "README" and n["rel"] not in tocs]
+    if readmes:
+        lines += ["", "---", "", "## 📄 README des repos", ""]
+        for note in sorted(readmes, key=lambda n: n["rel"]):
+            folder = note["rel"].rsplit("/", 1)[0]  # every title is README: name it by its folder
+            lines.append(f"- [[{note['link']}|{folder}]]" + (f" — {note['summary']}" if note["summary"] else ""))
     shared = [(t, m) for t, m in hubs if len({n["vault"] for n in m}) > 1]
     local = [(t, m) for t, m in hubs if len({n["vault"] for n in m}) <= 1]
     lines += ["", "---", "", "## 🔀 Sujets qui relient plusieurs vaults", ""]
