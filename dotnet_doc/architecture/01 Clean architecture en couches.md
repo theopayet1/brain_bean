@@ -10,7 +10,7 @@ aliases:
   - Clean architecture
   - Architecture en couches
 cree: 2026-09-30
-maj: 2026-09-30
+maj: 2026-12-08
 ---
 
 # Clean architecture en couches
@@ -91,4 +91,4 @@ public record TokenPayload(Guid UserId, string Email, string Role);
 
 - [[02 Injection de dépendances en .NET]] — comment chaque couche enregistre ses classes
 - [[03 Résultat d'un cas d'usage (Result)]] — ce que renvoie un service de `Application`
-- [[04 Architecture (Screen - ViewModel - Model)]] — la même idée de séparation côté Android *(lien valable dans brain_bean)*
+- [[01 Architecture (Screen - ViewModel - Model)]] — la même idée de séparation côté Android *(lien valable dans brain_bean)*
