@@ -10,7 +10,7 @@ genere: true
 # 🧠 Sujet — tests
 
 > [!abstract] En une phrase
-> Toutes les notes taguées `#sujet/tests` : **14 notes** dans **2 vaults** (doc_C-plus, dotnet_doc).
+> Toutes les notes taguées `#sujet/tests` : **15 notes** dans **2 vaults** (doc_C-plus, dotnet_doc).
 
 > [!warning] Note générée
 > Écrite par la synchro (`.github/scripts/build_hubs.py`) : toute modification à la main sera écrasée. Pour changer son contenu, change les tags `sujet/` des notes dans leur vault d'origine.
@@ -32,6 +32,7 @@ genere: true
 
 ## 📁 dotnet_doc
 
+- [[dotnet_doc/asp.net core/12 Vérifier la doc de l'API par des tests|12 Vérifier la doc de l'API par des tests]] — Une doc écrite à la main finit toujours par mentir : quelqu'un ajoute une route et oublie ses ///.
 - [[dotnet_doc/docker/02 Mailpit — tester les emails en local|02 Mailpit — tester les emails en local]] — Mailpit est un faux serveur mail lancé dans Docker : l'API lui envoie ses emails comme à un vrai serveur, mais rien ne part ; on les lit…
 - [[dotnet_doc/outils/02 Tester l'API avec un fichier http|02 Tester l'API avec un fichier http]] — Un fichier .http est un fichier texte de requêtes HTTP qu'on lance d'un clic depuis l'IDE : il remplace Postman, il est versionné dans gi…
 - [[dotnet_doc/tests/00 Tests .NET|00 Tests .NET]] — Un test unitaire vérifie un petit morceau de code tout seul, sans base de données ni réseau.

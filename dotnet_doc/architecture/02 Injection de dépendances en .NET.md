@@ -10,7 +10,7 @@ tags:
 aliases:
   - DI .NET
 cree: 2026-09-30
-maj: 2026-09-30
+maj: 2026-12-08
 ---
 
 # Injection de dépendances en .NET
@@ -109,4 +109,4 @@ services.AddHttpClient<IZabbixClient, ZabbixApiClient>((serviceProvider, httpCli
 
 - [[04 Tâches de fond (BackgroundService)]] — créer un scope depuis un singleton
 - [[01 Tester sans dépendances externes]] — l'intérêt de tout injecter : pouvoir tout remplacer
-- [[08 Koin (injection de dépendances)]] — le même principe en Kotlin *(lien valable dans brain_bean)*
+- [[05 Koin (injection de dépendances)]] — le même principe en Kotlin *(lien valable dans brain_bean)*

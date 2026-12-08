@@ -9,7 +9,7 @@ aliases:
   - CSharp / .NET — MOC
   - Accueil CSharp
 cree: 2026-09-30
-maj: 2026-10-26
+maj: 2026-12-02
 ---
 
 # 🗂️ C# / .NET — MOC
@@ -55,6 +55,7 @@ maj: 2026-10-26
 - [[09 Autorisation et isolation des données (IDOR)]] — pourquoi `[Authorize]` ne suffit pas
 - [[10 Lien d'accès par email (jeton à durée limitée)]] — jeton aléatoire, empreinte SHA-256, échange contre une session
 - [[11 Pièges ASP.NET Core et EF Core]] — erreurs rencontrées, cause et correction
+- [[12 Vérifier la doc de l'API par des tests]] — tests sur le document OpenAPI, contrat à jour, piège du merge
 
 ---
 

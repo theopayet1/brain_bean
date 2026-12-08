@@ -25,7 +25,7 @@ genere: true
 | doc_C-plus | [[doc_C-plus/cpp\|cpp]] | 92 |
 | doc_kotlin | [[doc_kotlin/kotlin\|kotlin]] | 48 |
 | docsbox | [[docsbox/lien utile\|lien utile]] | 7 |
-| dotnet_doc | [[dotnet_doc/csharp\|csharp]] | 54 |
+| dotnet_doc | [[dotnet_doc/csharp\|csharp]] | 53 |
 | guide | [[guide/01-demarrer\|01-demarrer]] | 5 |
 | skill-doc | — | 3 |
 
@@ -40,11 +40,11 @@ genere: true
 - [[sujets/sujet-injection-de-dependances|injection-de-dependances]] — 8 notes, doc_C-plus, doc_kotlin, dotnet_doc
 - [[sujets/sujet-ui|ui]] — 24 notes, doc_C-plus, doc_kotlin
 - [[sujets/sujet-base-de-donnees|base-de-donnees]] — 16 notes, doc_C-plus, dotnet_doc
-- [[sujets/sujet-tests|tests]] — 14 notes, doc_C-plus, dotnet_doc
+- [[sujets/sujet-tests|tests]] — 15 notes, doc_C-plus, dotnet_doc
 - [[sujets/sujet-compilation|compilation]] — 6 notes, doc_C-plus, doc_kotlin
 - [[sujets/sujet-evaluation|evaluation]] — 5 notes, doc_kotlin, dotnet_doc
 - [[sujets/sujet-qualite|qualite]] — 4 notes, doc_kotlin, dotnet_doc
-- [[sujets/sujet-documentation|documentation]] — 2 notes, doc_kotlin, dotnet_doc
+- [[sujets/sujet-documentation|documentation]] — 3 notes, doc_kotlin, dotnet_doc
 
 ---
 
@@ -57,12 +57,12 @@ genere: true
 - [[sujets/sujet-permissions|permissions]] — 7 notes, doc_kotlin
 - [[sujets/sujet-configuration|configuration]] — 5 notes, dotnet_doc
 - [[sujets/sujet-supervision|supervision]] — 5 notes, dotnet_doc
+- [[sujets/sujet-api-rest|api-rest]] — 4 notes, dotnet_doc
 - [[sujets/sujet-automatisation|automatisation]] — 4 notes, claude-skilljar
 - [[sujets/sujet-capacites-natives|capacites-natives]] — 4 notes, doc_kotlin
 - [[sujets/sujet-clean-architecture|clean-architecture]] — 4 notes, doc_kotlin
 - [[sujets/sujet-recherche|recherche]] — 4 notes, claude-skilljar
 - [[sujets/sujet-activity|activity]] — 3 notes, doc_kotlin
-- [[sujets/sujet-api-rest|api-rest]] — 3 notes, dotnet_doc
 - [[sujets/sujet-context|context]] — 3 notes, doc_kotlin
 - [[sujets/sujet-cycle-de-vie|cycle-de-vie]] — 3 notes, doc_kotlin
 - [[sujets/sujet-navigation|navigation]] — 3 notes, doc_kotlin

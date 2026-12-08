@@ -8,7 +8,7 @@ tags:
 aliases:
   - CSharp — ASP.NET Core
 cree: 2026-09-30
-maj: 2026-10-26
+maj: 2026-12-02
 ---
 
 # ASP.NET Core
@@ -70,6 +70,7 @@ flowchart TD
 | [[09 Autorisation et isolation des données (IDOR)]] | `[Authorize]` ne dit pas à qui appartient la donnée |
 | [[10 Lien d'accès par email (jeton à durée limitée)]] | Donner accès à une donnée sans compte |
 | [[11 Pièges ASP.NET Core et EF Core]] | Erreurs rencontrées et corrections |
+| [[12 Vérifier la doc de l'API par des tests]] | Faire échouer la CI quand une route n'est pas documentée |
 
 ---
 
