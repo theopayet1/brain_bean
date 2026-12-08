@@ -5,7 +5,9 @@ on:
     - cron: "0 */6 * * *"   # every 6 hours
   workflow_dispatch:         # manual "Run workflow" button
   push:
-    paths: [repos.txt]       # re-sync when the vault list changes
+    paths:                   # re-sync when the vault list or the hub builder changes
+      - repos.txt
+      - .github/scripts/build_hubs.py
 
 jobs:
   sync:
@@ -36,7 +38,7 @@ jobs:
             echo "::group::$owner/$name ($src) -> $dest"
             # Protected folders: never overwritten by a vault
             case "$dest" in
-              ""|.|..|.github|.github/*|guide|guide/*|autres-docs|autres-docs/*|skill-doc|skill-doc/*)
+              ""|.|..|.github|.github/*|guide|guide/*|autres-docs|autres-docs/*|skill-doc|skill-doc/*|sujets|sujets/*)
                 echo "::error::'$dest' is a reserved folder, pick another destination for $owner/$name"
                 exit 1 ;;
             esac
@@ -51,6 +53,9 @@ jobs:
             echo "::endgroup::"
           done
           rm -rf tmp
+
+      - name: Build topic hubs
+        run: python3 .github/scripts/build_hubs.py .
 
       - name: Commit and push
         run: |
