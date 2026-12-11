@@ -6,5 +6,6 @@ https://github.com/theopayet1/docsbox.git
 https://github.com/theopayet1/dotnet_doc.git
 https://github.com/theopayet1/doc_C-plus
 https://github.com/theopayet1/claude-skilljar.git
+https://github.com/theopayet1/Vue_Doc.git
 # Example:
 # my-vault-repo  docs  my-vault
