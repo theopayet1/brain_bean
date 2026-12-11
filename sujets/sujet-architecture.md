@@ -10,10 +10,18 @@ genere: true
 # 🧠 Sujet — architecture
 
 > [!abstract] En une phrase
-> Toutes les notes taguées `#sujet/architecture` : **36 notes** dans **3 vaults** (doc_C-plus, doc_kotlin, dotnet_doc).
+> Toutes les notes taguées `#sujet/architecture` : **39 notes** dans **4 vaults** (Vue_Doc, doc_C-plus, doc_kotlin, dotnet_doc).
 
 > [!warning] Note générée
 > Écrite par la synchro (`.github/scripts/build_hubs.py`) : toute modification à la main sera écrasée. Pour changer son contenu, change les tags `sujet/` des notes dans leur vault d'origine.
+
+---
+
+## 📁 Vue_Doc
+
+- [[Vue_Doc/01 Vue pour un dev Angular|01 Vue pour un dev Angular]] — Chaque brique d'Angular (avec NgModule) a son équivalent Vue, souvent plus simple.
+- [[Vue_Doc/03 Les composables|03 Les composables]] — En Vue, la logique partagée est une simple fonction useXxx() : pas de classe, pas d'injection.
+- [[Vue_Doc/05 Organiser un projet Vue|05 Organiser un projet Vue]] — Vue n'impose aucune arborescence : on range par fonctionnalité, et on distingue une view (a une route) d'un component (n'en a pas).
 
 ---
 

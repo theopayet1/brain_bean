@@ -20,6 +20,7 @@ genere: true
 
 | Dossier | Sommaire | Notes |
 |---|---|---|
+| Vue_Doc | [[Vue_Doc/vue\|vue]] | 7 |
 | autres-docs | [[autres-docs/_index\|_index]] | 1 |
 | claude-skilljar | [[claude-skilljar/claude-skilljar\|claude-skilljar]] | 14 |
 | doc_C-plus | [[doc_C-plus/cpp\|cpp]] | 92 |
@@ -33,6 +34,7 @@ genere: true
 
 ## 📄 README des repos
 
+- [[Vue_Doc/README|Vue_Doc]]
 - [[claude-skilljar/README|claude-skilljar]]
 - [[doc_C-plus/README|doc_C-plus]]
 - [[doc_C-plus/_projet-exemple/bookshelf/README|doc_C-plus/_projet-exemple/bookshelf]]
@@ -43,19 +45,21 @@ genere: true
 
 ## 🔀 Sujets qui relient plusieurs vaults
 
+- [[sujets/sujet-architecture|architecture]] — 39 notes, Vue_Doc, doc_C-plus, doc_kotlin, dotnet_doc
 - [[sujets/sujet-securite|securite]] — 18 notes, claude-skilljar, doc_C-plus, doc_kotlin, dotnet_doc
-- [[sujets/sujet-architecture|architecture]] — 36 notes, doc_C-plus, doc_kotlin, dotnet_doc
+- [[sujets/sujet-injection-de-dependances|injection-de-dependances]] — 9 notes, Vue_Doc, doc_C-plus, doc_kotlin, dotnet_doc
+- [[sujets/sujet-ui|ui]] — 25 notes, Vue_Doc, doc_C-plus, doc_kotlin
 - [[sujets/sujet-build|build]] — 19 notes, doc_C-plus, doc_kotlin, dotnet_doc
 - [[sujets/sujet-debug|debug]] — 12 notes, doc_C-plus, doc_kotlin, dotnet_doc
-- [[sujets/sujet-injection-de-dependances|injection-de-dependances]] — 8 notes, doc_C-plus, doc_kotlin, dotnet_doc
-- [[sujets/sujet-ui|ui]] — 24 notes, doc_C-plus, doc_kotlin
 - [[sujets/sujet-base-de-donnees|base-de-donnees]] — 16 notes, doc_C-plus, dotnet_doc
 - [[sujets/sujet-tests|tests]] — 15 notes, doc_C-plus, dotnet_doc
 - [[sujets/sujet-ia|ia]] — 8 notes, claude-skilljar, skill-doc
 - [[sujets/sujet-compilation|compilation]] — 6 notes, doc_C-plus, doc_kotlin
 - [[sujets/sujet-evaluation|evaluation]] — 5 notes, doc_kotlin, dotnet_doc
+- [[sujets/sujet-navigation|navigation]] — 4 notes, Vue_Doc, doc_kotlin
 - [[sujets/sujet-qualite|qualite]] — 4 notes, doc_kotlin, dotnet_doc
 - [[sujets/sujet-documentation|documentation]] — 3 notes, doc_kotlin, dotnet_doc
+- [[sujets/sujet-performance|performance]] — 2 notes, Vue_Doc, dotnet_doc
 
 ---
 
@@ -75,7 +79,6 @@ genere: true
 - [[sujets/sujet-activity|activity]] — 3 notes, doc_kotlin
 - [[sujets/sujet-context|context]] — 3 notes, doc_kotlin
 - [[sujets/sujet-cycle-de-vie|cycle-de-vie]] — 3 notes, doc_kotlin
-- [[sujets/sujet-navigation|navigation]] — 3 notes, doc_kotlin
 - [[sujets/sujet-notifications|notifications]] — 3 notes, doc_kotlin
 - [[sujets/sujet-synchronisation|synchronisation]] — 3 notes, dotnet_doc
 - [[sujets/sujet-concurrence|concurrence]] — 2 notes, doc_C-plus

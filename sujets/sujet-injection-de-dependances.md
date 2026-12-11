@@ -10,10 +10,16 @@ genere: true
 # 🧠 Sujet — injection-de-dependances
 
 > [!abstract] En une phrase
-> Toutes les notes taguées `#sujet/injection-de-dependances` : **8 notes** dans **3 vaults** (doc_C-plus, doc_kotlin, dotnet_doc).
+> Toutes les notes taguées `#sujet/injection-de-dependances` : **9 notes** dans **4 vaults** (Vue_Doc, doc_C-plus, doc_kotlin, dotnet_doc).
 
 > [!warning] Note générée
 > Écrite par la synchro (`.github/scripts/build_hubs.py`) : toute modification à la main sera écrasée. Pour changer son contenu, change les tags `sujet/` des notes dans leur vault d'origine.
+
+---
+
+## 📁 Vue_Doc
+
+- [[Vue_Doc/03 Les composables|03 Les composables]] — En Vue, la logique partagée est une simple fonction useXxx() : pas de classe, pas d'injection.
 
 ---
 

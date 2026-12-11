@@ -10,10 +10,16 @@ genere: true
 # 🧠 Sujet — navigation
 
 > [!abstract] En une phrase
-> Toutes les notes taguées `#sujet/navigation` : **3 notes** dans **1 vault** (doc_kotlin).
+> Toutes les notes taguées `#sujet/navigation` : **4 notes** dans **2 vaults** (Vue_Doc, doc_kotlin).
 
 > [!warning] Note générée
 > Écrite par la synchro (`.github/scripts/build_hubs.py`) : toute modification à la main sera écrasée. Pour changer son contenu, change les tags `sujet/` des notes dans leur vault d'origine.
+
+---
+
+## 📁 Vue_Doc
+
+- [[Vue_Doc/04 Vue Router|04 Vue Router]] — Vue Router associe une URL à un composant, charge chaque écran seulement quand on y va, et peut bloquer une route avec un guard.
 
 ---
 

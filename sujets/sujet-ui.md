@@ -10,10 +10,16 @@ genere: true
 # 🧠 Sujet — ui
 
 > [!abstract] En une phrase
-> Toutes les notes taguées `#sujet/ui` : **24 notes** dans **2 vaults** (doc_C-plus, doc_kotlin).
+> Toutes les notes taguées `#sujet/ui` : **25 notes** dans **3 vaults** (Vue_Doc, doc_C-plus, doc_kotlin).
 
 > [!warning] Note générée
 > Écrite par la synchro (`.github/scripts/build_hubs.py`) : toute modification à la main sera écrasée. Pour changer son contenu, change les tags `sujet/` des notes dans leur vault d'origine.
+
+---
+
+## 📁 Vue_Doc
+
+- [[Vue_Doc/02 Les composants Vue|02 Les composants Vue]] — Un composant Vue tient dans un seul fichier .vue : le code, le HTML et le style.
 
 ---
 
