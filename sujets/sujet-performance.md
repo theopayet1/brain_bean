@@ -19,7 +19,7 @@ genere: true
 
 ## 📁 Vue_Doc
 
-- [[Vue_Doc/04 Vue Router|04 Vue Router]] — Vue Router associe une URL à un composant, charge chaque écran seulement quand on y va, et peut bloquer une route avec un guard.
+- [[Vue_Doc/router/02 Le lazy loading|02 Le lazy loading]] — Avec component: () => import('./XxxView.vue'), l'écran est mis dans un fichier JS à part, téléchargé seulement quand on visite la route.
 
 ---
 

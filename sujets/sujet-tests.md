@@ -10,10 +10,16 @@ genere: true
 # 🧠 Sujet — tests
 
 > [!abstract] En une phrase
-> Toutes les notes taguées `#sujet/tests` : **15 notes** dans **2 vaults** (doc_C-plus, dotnet_doc).
+> Toutes les notes taguées `#sujet/tests` : **16 notes** dans **3 vaults** (Vue_Doc, doc_C-plus, dotnet_doc).
 
 > [!warning] Note générée
 > Écrite par la synchro (`.github/scripts/build_hubs.py`) : toute modification à la main sera écrasée. Pour changer son contenu, change les tags `sujet/` des notes dans leur vault d'origine.
+
+---
+
+## 📁 Vue_Doc
+
+- [[Vue_Doc/http/04 Tester un client HTTP|04 Tester un client HTTP]] — On ne lance pas de serveur pour tester un client HTTP : on remplace fetch par une fausse fonction qui renvoie des réponses écrites à l'av…
 
 ---
 

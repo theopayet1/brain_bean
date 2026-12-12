@@ -10,7 +10,7 @@ genere: true
 # 🧠 Sujet — ui
 
 > [!abstract] En une phrase
-> Toutes les notes taguées `#sujet/ui` : **25 notes** dans **3 vaults** (Vue_Doc, doc_C-plus, doc_kotlin).
+> Toutes les notes taguées `#sujet/ui` : **32 notes** dans **3 vaults** (Vue_Doc, doc_C-plus, doc_kotlin).
 
 > [!warning] Note générée
 > Écrite par la synchro (`.github/scripts/build_hubs.py`) : toute modification à la main sera écrasée. Pour changer son contenu, change les tags `sujet/` des notes dans leur vault d'origine.
@@ -19,7 +19,14 @@ genere: true
 
 ## 📁 Vue_Doc
 
-- [[Vue_Doc/02 Les composants Vue|02 Les composants Vue]] — Un composant Vue tient dans un seul fichier .vue : le code, le HTML et le style.
+- [[Vue_Doc/composants/00 Les composants Vue|00 Les composants Vue]] — Tout ce qu'il faut pour écrire un composant : le fichier .vue, les données qui redessinent l'écran, le template, les entrées / sorties et…
+- [[Vue_Doc/composants/01 Le fichier vue (SFC)|01 Le fichier vue (SFC)]] — En Angular, un composant c'est 3 fichiers.
+- [[Vue_Doc/composants/02 La réactivité (ref et computed)|02 La réactivité (ref et computed)]] — Une donnée créée avec ref() redessine l'écran toute seule quand elle change, et computed() en déduit d'autres valeurs.
+- [[Vue_Doc/composants/03 Le template|03 Le template]] — Le <template> est du HTML enrichi de directives (v-if, v-for, v-model…), très proches de la syntaxe Angular.
+- [[Vue_Doc/composants/04 Props et emits|04 Props et emits]] — Les props sont les données que le parent donne à l'enfant (@Input()), les emits les événements que l'enfant renvoie au parent (@Output()).
+- [[Vue_Doc/composants/06 Les slots|06 Les slots]] — Un slot est un emplacement dans le template d'un composant, que le parent remplit avec son propre contenu.
+- [[Vue_Doc/composants/07 Les composants de base|07 Les composants de base]] — Dès qu'une brique d'interface sert deux fois (un champ, un bouton, une alerte), elle devient un composant BaseXxx.vue avec son propre style.
+- [[Vue_Doc/scss/06 Pièges CSS fréquents|06 Pièges CSS fréquents]] — Les bugs de mise en page rencontrés en construisant une vraie page Vue, leur cause, et la correction dans le composant concerné plutôt qu…
 
 ---
 

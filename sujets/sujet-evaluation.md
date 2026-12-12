@@ -10,10 +10,16 @@ genere: true
 # 🧠 Sujet — evaluation
 
 > [!abstract] En une phrase
-> Toutes les notes taguées `#sujet/evaluation` : **5 notes** dans **2 vaults** (doc_kotlin, dotnet_doc).
+> Toutes les notes taguées `#sujet/evaluation` : **6 notes** dans **3 vaults** (Vue_Doc, doc_kotlin, dotnet_doc).
 
 > [!warning] Note générée
 > Écrite par la synchro (`.github/scripts/build_hubs.py`) : toute modification à la main sera écrasée. Pour changer son contenu, change les tags `sujet/` des notes dans leur vault d'origine.
+
+---
+
+## 📁 Vue_Doc
+
+- [[Vue_Doc/scss/07 Comparer les architectures CSS|07 Comparer les architectures CSS]] — Il n'y a pas « une bonne » architecture CSS : chacune règle certains problèmes (spécificité, duplication, couplage) et en crée d'autres.
 
 ---
 

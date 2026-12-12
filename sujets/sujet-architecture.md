@@ -10,7 +10,7 @@ genere: true
 # 🧠 Sujet — architecture
 
 > [!abstract] En une phrase
-> Toutes les notes taguées `#sujet/architecture` : **39 notes** dans **4 vaults** (Vue_Doc, doc_C-plus, doc_kotlin, dotnet_doc).
+> Toutes les notes taguées `#sujet/architecture` : **46 notes** dans **4 vaults** (Vue_Doc, doc_C-plus, doc_kotlin, dotnet_doc).
 
 > [!warning] Note générée
 > Écrite par la synchro (`.github/scripts/build_hubs.py`) : toute modification à la main sera écrasée. Pour changer son contenu, change les tags `sujet/` des notes dans leur vault d'origine.
@@ -19,9 +19,16 @@ genere: true
 
 ## 📁 Vue_Doc
 
-- [[Vue_Doc/01 Vue pour un dev Angular|01 Vue pour un dev Angular]] — Chaque brique d'Angular (avec NgModule) a son équivalent Vue, souvent plus simple.
-- [[Vue_Doc/03 Les composables|03 Les composables]] — En Vue, la logique partagée est une simple fonction useXxx() : pas de classe, pas d'injection.
-- [[Vue_Doc/05 Organiser un projet Vue|05 Organiser un projet Vue]] — Vue n'impose aucune arborescence : on range par fonctionnalité, et on distingue une view (a une route) d'un component (n'en a pas).
+- [[Vue_Doc/architecture/00 Architecture d'un projet Vue|00 Architecture d'un projet Vue]] — Vue n'impose aucune arborescence : cette section explique comment ranger un projet pour qu'il reste lisible.
+- [[Vue_Doc/architecture/01 View ou component|01 View ou component]] — Techniquement tout est un composant.
+- [[Vue_Doc/architecture/02 Ranger par fonctionnalité|02 Ranger par fonctionnalité]] — On regroupe ce qui change ensemble dans un dossier par fonctionnalité, plutôt que tout trier par type à l'échelle de l'app (views/, servi…
+- [[Vue_Doc/architecture/03 Conventions de nommage Vue|03 Conventions de nommage Vue]] — Le Style Guide officiel de Vue ne parle pas de dossiers, seulement de noms.
+- [[Vue_Doc/composables/00 Les composables|00 Les composables]] — Ce qui remplace les services Angular : des fonctions qu'on importe, sans classe ni injection.
+- [[Vue_Doc/composables/01 Les composables|01 Les composables]] — Un composable est une simple fonction useXxx() qui regroupe des ref, des computed et des fonctions, pour les réutiliser dans plusieurs co…
+- [[Vue_Doc/composables/02 Partager un état|02 Partager un état]] — Pour que toute l'app voie la même donnée (l'utilisateur connecté, par exemple), on déclare le ref hors de la fonction, au niveau du module.
+- [[Vue_Doc/http/01 Le client HTTP commun|01 Le client HTTP commun]] — Une classe qui enveloppe fetch pour un serveur : 4 méthodes visibles en haut (get, post, put, delete), un tronc commun send qu'elles appe…
+- [[Vue_Doc/la base/01 Vue pour un dev Angular|01 Vue pour un dev Angular]] — Chaque brique d'Angular (version avec NgModule) a son équivalent Vue, presque toujours plus simple.
+- [[Vue_Doc/scss/04 Organiser les fichiers SCSS|04 Organiser les fichiers SCSS]] — Les outils (tokens, mixins, points de rupture) sont des partials qui ne génèrent aucun CSS, rassemblés par _tools.scss.
 
 ---
 

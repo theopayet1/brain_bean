@@ -10,10 +10,17 @@ genere: true
 # 🧠 Sujet — auth
 
 > [!abstract] En une phrase
-> Toutes les notes taguées `#sujet/auth` : **10 notes** dans **1 vault** (dotnet_doc).
+> Toutes les notes taguées `#sujet/auth` : **12 notes** dans **2 vaults** (Vue_Doc, dotnet_doc).
 
 > [!warning] Note générée
 > Écrite par la synchro (`.github/scripts/build_hubs.py`) : toute modification à la main sera écrasée. Pour changer son contenu, change les tags `sujet/` des notes dans leur vault d'origine.
+
+---
+
+## 📁 Vue_Doc
+
+- [[Vue_Doc/http/02 Un client HTTP par rôle|02 Un client HTTP par rôle]] — Chaque partie de l'app a son client, une sous-classe de HttpClient qui n'ajoute que ce que son serveur exige : les cookies et le CSRF d'u…
+- [[Vue_Doc/router/04 Les guards|04 Les guards]] — Un guard est une fonction appelée avant chaque changement de page : elle laisse passer, annule ou redirige.
 
 ---
 

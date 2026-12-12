@@ -10,10 +10,17 @@ genere: true
 # 🧠 Sujet — build
 
 > [!abstract] En une phrase
-> Toutes les notes taguées `#sujet/build` : **19 notes** dans **3 vaults** (doc_C-plus, doc_kotlin, dotnet_doc).
+> Toutes les notes taguées `#sujet/build` : **21 notes** dans **4 vaults** (Vue_Doc, doc_C-plus, doc_kotlin, dotnet_doc).
 
 > [!warning] Note générée
 > Écrite par la synchro (`.github/scripts/build_hubs.py`) : toute modification à la main sera écrasée. Pour changer son contenu, change les tags `sujet/` des notes dans leur vault d'origine.
+
+---
+
+## 📁 Vue_Doc
+
+- [[Vue_Doc/la base/02 Créer et lancer un projet Vue|02 Créer et lancer un projet Vue]] — npm create vue génère le projet, main.ts le démarre, et trois commandes suffisent au quotidien.
+- [[Vue_Doc/la base/03 TypeScript dans Vue|03 TypeScript dans Vue]] — Un projet Vue est en TypeScript grâce à quatre éléments ajoutés par npm create vue.
 
 ---
 

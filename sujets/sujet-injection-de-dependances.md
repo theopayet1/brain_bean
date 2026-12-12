@@ -19,7 +19,7 @@ genere: true
 
 ## 📁 Vue_Doc
 
-- [[Vue_Doc/03 Les composables|03 Les composables]] — En Vue, la logique partagée est une simple fonction useXxx() : pas de classe, pas d'injection.
+- [[Vue_Doc/composables/01 Les composables|01 Les composables]] — Un composable est une simple fonction useXxx() qui regroupe des ref, des computed et des fonctions, pour les réutiliser dans plusieurs co…
 
 ---
 

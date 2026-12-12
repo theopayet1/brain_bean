@@ -10,10 +10,16 @@ genere: true
 # 🧠 Sujet — conventions
 
 > [!abstract] En une phrase
-> Toutes les notes taguées `#sujet/conventions` : **2 notes** dans **1 vault** (doc_kotlin).
+> Toutes les notes taguées `#sujet/conventions` : **3 notes** dans **2 vaults** (Vue_Doc, doc_kotlin).
 
 > [!warning] Note générée
 > Écrite par la synchro (`.github/scripts/build_hubs.py`) : toute modification à la main sera écrasée. Pour changer son contenu, change les tags `sujet/` des notes dans leur vault d'origine.
+
+---
+
+## 📁 Vue_Doc
+
+- [[Vue_Doc/architecture/03 Conventions de nommage Vue|03 Conventions de nommage Vue]] — Le Style Guide officiel de Vue ne parle pas de dossiers, seulement de noms.
 
 ---
 

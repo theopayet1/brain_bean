@@ -10,10 +10,16 @@ genere: true
 # 🧠 Sujet — debug
 
 > [!abstract] En une phrase
-> Toutes les notes taguées `#sujet/debug` : **12 notes** dans **3 vaults** (doc_C-plus, doc_kotlin, dotnet_doc).
+> Toutes les notes taguées `#sujet/debug` : **13 notes** dans **4 vaults** (Vue_Doc, doc_C-plus, doc_kotlin, dotnet_doc).
 
 > [!warning] Note générée
 > Écrite par la synchro (`.github/scripts/build_hubs.py`) : toute modification à la main sera écrasée. Pour changer son contenu, change les tags `sujet/` des notes dans leur vault d'origine.
+
+---
+
+## 📁 Vue_Doc
+
+- [[Vue_Doc/scss/06 Pièges CSS fréquents|06 Pièges CSS fréquents]] — Les bugs de mise en page rencontrés en construisant une vraie page Vue, leur cause, et la correction dans le composant concerné plutôt qu…
 
 ---
 
